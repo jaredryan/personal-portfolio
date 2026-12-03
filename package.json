@@ -29,7 +29,7 @@
     "@astrojs/check": "^0.9.9",
     "@iconify-json/lucide": "^1.2.118",
     "@iconify-json/simple-icons": "^1.2.91",
-    "astro-icon": "^1.1.5",
+    "astro-icon": "^1.2.0",
     "browserslist": "^4.28.7",
     "jsdom": "^29.1.1",
     "lightningcss": "^1.33.0",
